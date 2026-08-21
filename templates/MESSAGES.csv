@@ -1,0 +1,8 @@
+id,level,text,tone,weight,enabled
+001,1,This could be going considerably better.,sarcastic,1,TRUE
+002,2,Time to turn this around.,challenging,1,TRUE
+003,3,You can do better than this.,teasing,1,TRUE
+004,4,Keep moving.,dry,1,TRUE
+005,5,Nice progress. Keep going.,warm,1,TRUE
+006,6,Look at you actually getting things done.,playful,2,TRUE
+007,7,At this point you're just showing off.,hype,2,TRUE
